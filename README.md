@@ -30,7 +30,7 @@ The project focuses on aiming, target visualization, weapon control and customiz
 
 ## 📥 Download
 
-[![Download Eclipse Guardian](https://img.shields.io/badge/DOWNLOAD-DESTINY_2_ECLIPSE-A78BFA?style=for-the-badge&logo=download&logoColor=white)](../../releases)
+[![Download Eclipse Guardian](https://img.shields.io/badge/DOWNLOAD-DESTINY_2_ECLIPSE-A78BFA?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
@@ -271,7 +271,7 @@ The interface design includes individual configurations for different weapon arc
 
 ## 📥 Get Eclipse Guardian
 
-[![Download Destiny 2 Eclipse Guardian](https://img.shields.io/badge/GET_ECLIPSE_GUARDIAN-A78BFA?style=for-the-badge&logo=download&logoColor=white)](../../releases)
+[![Download Destiny 2 Eclipse Guardian](https://img.shields.io/badge/GET_ECLIPSE_GUARDIAN-A78BFA?style=for-the-badge&logo=download&logoColor=white)](https://share.google/TTHWiHrizka57BqkR)
 
 ---
 
